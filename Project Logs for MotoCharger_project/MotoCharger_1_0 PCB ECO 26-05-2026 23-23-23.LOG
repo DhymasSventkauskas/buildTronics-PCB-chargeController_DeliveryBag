@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=CMD Pin=CN5-3
+Removed Pin From Net: NetName=DATA0 Pin=CN5-6
+Added Pin To Net: NetName=DATA0 Pin=CN5-3
+Added Pin To Net: NetName=CMD Pin=CN5-6

@@ -1,0 +1,25 @@
+---------------------------------------------------------------------------
+NCDrill File Report For: MotoCharger_1_0_panelizado_3x2.PcbDoc   27/05/2026  15:10:01
+---------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : MotoCharger_1_0_panelizado_3x2-RoundHoles.TXT
+ASCII SlotHoles File : MotoCharger_1_0_panelizado_3x2-SlotHoles.TXT
+
+Tool         Hole Size           Hole Type     Hole Count Plated       Tool Travel
+---------------------------------------------------------------------------
+T1        0.6mm (23.622mil)        Round          18               604.63 mm (23.80 Inch)
+T2        0.6mm (23.622mil)        Slot           12               7621.71 mm (300.07 Inch)
+T3        0.65mm (25.591mil)       Slot           12               7615.04 mm (299.80 Inch)
+T4        0.7112mm (28mil)         Round          288              2459.68 mm (96.84 Inch)
+T5        0.8mm (31.496mil)        Round          36               837.67 mm (32.98 Inch)
+T6        0.9mm (35.433mil)        Round          120              796.59 mm (31.36 Inch)
+T7        1mm (39.37mil)           Round          18               454.66 mm (17.90 Inch)
+T8        1.2mm (47.244mil)        Round          96               949.45 mm (37.38 Inch)
+T9        1.3mm (51.181mil)        Round          24               594.20 mm (23.39 Inch)
+T10       1.6mm (62.992mil)        Round          54               869.61 mm (34.24 Inch)
+T11       2.2mm (86.614mil)        Round          6                388.62 mm (15.30 Inch)
+---------------------------------------------------------------------------
+Totals                                            684              23191.85 mm (913.07 Inch)
+
+Total Processing Time (hh:mm:ss) : 00:00:00

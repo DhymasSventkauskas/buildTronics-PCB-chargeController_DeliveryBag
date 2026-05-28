@@ -1,0 +1,180 @@
+Added Component: Designator=BT3(CHAVE_TACTIL2)
+Added Component: Designator=C9(Capacitor0603)
+Added Component: Designator=C10(Capacitor0603)
+Added Component: Designator=C11(Capacitor0603)
+Added Component: Designator=C12(Capacitor0603)
+Added Component: Designator=C13(Capacitor0603)
+Added Component: Designator=C14(Capacitor0603)
+Added Component: Designator=CN5(PINBAR 10X2)
+Added Component: Designator=D8(Resistor 3W)
+Added Component: Designator=D9(Resistor 3W)
+Added Component: Designator=D10(Resistor 3W)
+Added Component: Designator=R18(Resistor0603)
+Added Component: Designator=R19(Resistor0603)
+Added Component: Designator=R20(Resistor0603)
+Added Component: Designator=R21(Resistor0603)
+Added Component: Designator=R23(Resistor0603)
+Added Component: Designator=R25(Resistor0603)
+Added Component: Designator=R26(Resistor0603)
+Added Component: Designator=U3(SOIC8)
+Added Component: Designator=U4(SOIC8)
+Added Component: Designator=U5(SOIC8)
+Added Pin To Net: NetName=3V3 Pin=CN5-18
+Added Pin To Net: NetName=3V3 Pin=U3-8
+Added Pin To Net: NetName=3V3 Pin=U4-8
+Added Pin To Net: NetName=3V3 Pin=U5-8
+Added Net: Name=3V3
+Added Pin To Net: NetName=12V_OUT Pin=CN5-19
+Added Net: Name=12V_OUT
+Added Pin To Net: NetName=BAT_AUX_HALL Pin=U3-3
+Added Pin To Net: NetName=BAT_AUX_HALL Pin=U3-4
+Added Net: Name=BAT_AUX_HALL
+Added Pin To Net: NetName=BAT_AUX Pin=R19-1
+Added Pin To Net: NetName=BAT_AUX Pin=U3-1
+Added Pin To Net: NetName=BAT_AUX Pin=U3-2
+Added Net: Name=BAT_AUX
+Added Pin To Net: NetName=BAT_MOTO_HALL Pin=U4-3
+Added Pin To Net: NetName=BAT_MOTO_HALL Pin=U4-4
+Added Net: Name=BAT_MOTO_HALL
+Added Pin To Net: NetName=BAT_MOTO Pin=R23-1
+Added Pin To Net: NetName=BAT_MOTO Pin=U4-1
+Added Pin To Net: NetName=BAT_MOTO Pin=U4-2
+Added Net: Name=BAT_MOTO
+Added Pin To Net: NetName=CARGA_BAU_HALL Pin=U5-3
+Added Pin To Net: NetName=CARGA_BAU_HALL Pin=U5-4
+Added Net: Name=CARGA_BAU_HALL
+Added Pin To Net: NetName=CARGA_BAU Pin=U5-1
+Added Pin To Net: NetName=CARGA_BAU Pin=U5-2
+Added Net: Name=CARGA_BAU
+Added Pin To Net: NetName=CLK Pin=CN5-14
+Added Net: Name=CLK
+Added Pin To Net: NetName=CMD Pin=CN5-16
+Added Net: Name=CMD
+Added Net: Name=D+
+Added Net: Name=D-
+Added Pin To Net: NetName=DATA0 Pin=CN5-12
+Added Net: Name=DATA0
+Added Net: Name=DATA3
+Added Net: Name=EN
+Added Pin To Net: NetName=GND Pin=BT3-1
+Added Pin To Net: NetName=GND Pin=C9-2
+Added Pin To Net: NetName=GND Pin=C10-2
+Added Pin To Net: NetName=GND Pin=C11-2
+Added Pin To Net: NetName=GND Pin=C12-2
+Added Pin To Net: NetName=GND Pin=C13-2
+Added Pin To Net: NetName=GND Pin=C14-2
+Added Pin To Net: NetName=GND Pin=CN5-20
+Added Pin To Net: NetName=GND Pin=R20-2
+Added Pin To Net: NetName=GND Pin=R25-2
+Added Pin To Net: NetName=GND Pin=U3-5
+Added Pin To Net: NetName=GND Pin=U4-5
+Added Pin To Net: NetName=GND Pin=U5-5
+Added Net: Name=GND
+Added Pin To Net: NetName=IO01 Pin=R23-2
+Added Pin To Net: NetName=IO01 Pin=R25-1
+Added Net: Name=IO01
+Added Pin To Net: NetName=IO02 Pin=R19-2
+Added Pin To Net: NetName=IO02 Pin=R20-1
+Added Net: Name=IO02
+Added Pin To Net: NetName=IO03 Pin=C12-1
+Added Pin To Net: NetName=IO03 Pin=R21-1
+Added Net: Name=IO03
+Added Pin To Net: NetName=IO04 Pin=C10-1
+Added Pin To Net: NetName=IO04 Pin=R18-1
+Added Net: Name=IO04
+Added Pin To Net: NetName=IO05 Pin=C14-1
+Added Pin To Net: NetName=IO05 Pin=R26-1
+Added Net: Name=IO05
+Added Net: Name=IO06
+Added Net: Name=IO07
+Added Net: Name=IO15
+Added Net: Name=IO16
+Added Pin To Net: NetName=IO17 Pin=CN5-1
+Added Net: Name=IO17
+Added Pin To Net: NetName=IO18 Pin=CN5-2
+Added Net: Name=IO18
+Added Pin To Net: NetName=IO21 Pin=CN5-3
+Added Net: Name=IO21
+Added Pin To Net: NetName=IO38 Pin=CN5-4
+Added Net: Name=IO38
+Added Pin To Net: NetName=IO39 Pin=CN5-5
+Added Net: Name=IO39
+Added Pin To Net: NetName=IO40 Pin=CN5-6
+Added Net: Name=IO40
+Added Pin To Net: NetName=IO41 Pin=CN5-7
+Added Net: Name=IO41
+Added Pin To Net: NetName=IO42 Pin=CN5-8
+Added Net: Name=IO42
+Added Pin To Net: NetName=IO47 Pin=CN5-9
+Added Net: Name=IO47
+Added Pin To Net: NetName=IO48 Pin=CN5-10
+Added Net: Name=IO48
+Added Net: Name=NetBT2_1
+Added Pin To Net: NetName=NetBT3_2 Pin=BT3-2
+Added Net: Name=NetBT3_2
+Added Net: Name=NetBT4_1
+Added Net: Name=NetC7_1
+Added Net: Name=NetC7_2
+Added Net: Name=NetC8_1
+Added Net: Name=NetC8_2
+Added Pin To Net: NetName=NetC9_1 Pin=C9-1
+Added Pin To Net: NetName=NetC9_1 Pin=U3-6
+Added Net: Name=NetC9_1
+Added Pin To Net: NetName=NetC11_1 Pin=C11-1
+Added Pin To Net: NetName=NetC11_1 Pin=U4-6
+Added Net: Name=NetC11_1
+Added Pin To Net: NetName=NetC13_1 Pin=C13-1
+Added Pin To Net: NetName=NetC13_1 Pin=U5-6
+Added Net: Name=NetC13_1
+Added Net: Name=NetCN3_1
+Added Net: Name=NetCN3_2
+Added Net: Name=NetCN4_2
+Added Net: Name=NetCN8_2
+Added Net: Name=NetD2_C
+Added Net: Name=NetD5_K
+Added Net: Name=NetD6_K
+Added Net: Name=NetD7_A
+Added Net: Name=NetD8_A
+Added Net: Name=NetD8_K
+Added Net: Name=NetD11_A
+Added Net: Name=NetOPT1_1
+Added Net: Name=NetOPT2_1
+Added Net: Name=NetPTC2_2
+Added Net: Name=NetPTC3_2
+Added Net: Name=NetQ1_1
+Added Net: Name=NetQ2_1
+Added Net: Name=NetR7_1
+Added Net: Name=NetR8_2
+Added Net: Name=NetR10_1
+Added Net: Name=NetR11_2
+Added Net: Name=NetR14_2
+Added Net: Name=NetR16_2
+Added Pin To Net: NetName=NetR18_2 Pin=R18-2
+Added Pin To Net: NetName=NetR18_2 Pin=U3-7
+Added Net: Name=NetR18_2
+Added Pin To Net: NetName=NetR21_2 Pin=R21-2
+Added Pin To Net: NetName=NetR21_2 Pin=U4-7
+Added Net: Name=NetR21_2
+Added Pin To Net: NetName=NetR26_2 Pin=R26-2
+Added Pin To Net: NetName=NetR26_2 Pin=U5-7
+Added Net: Name=NetR26_2
+Added Pin To Net: NetName=RXD0 Pin=CN5-11
+Added Net: Name=RXD0
+Added Pin To Net: NetName=SCL_RTC Pin=CN5-17
+Added Net: Name=SCL_RTC
+Added Pin To Net: NetName=SDA_RTC Pin=CN5-15
+Added Net: Name=SDA_RTC
+Added Pin To Net: NetName=TXD0 Pin=CN5-13
+Added Net: Name=TXD0
+Added Class: Name=ESP32
+Added Class: Name=Fonte
+Added Class: Name=Inputs
+Added Class: Name=MotoCharger
+Added Class: Name=Potencia e corrente
+Added Class: Name=RTC
+Added Room: Name=ESP32
+Added Room: Name=Fonte
+Added Room: Name=Inputs
+Added Room: Name=MotoCharger
+Added Room: Name=Potencia e corrente
+Added Room: Name=RTC

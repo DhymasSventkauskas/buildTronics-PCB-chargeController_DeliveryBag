@@ -1,0 +1,117 @@
+Protel Design System Design Rule Check
+PCB File : Z:\C_Host\Altium\chargeController_DeliveryBag\MotoCharger_1_0.PcbDoc
+Date     : 27/05/2026
+Time     : 11:32:18
+
+Processing Rule : Clearance Constraint (Gap=25mil) (Disabled)((InNet('GND') AND IsRegion)),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=6mil) (InNet('D+')),(InNet('D-'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=6mil) (IsPad AND InComponent('CN1')),(IsTrack)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=10mil) (All),(All)
+   Violation between Pad CN1-2(2104.41mil,2938.244mil)  Top Layer and 
+                     Pad CN1-1(2078.819mil,2938.244mil)  Top Layer
+   Violation between Pad CN1-4(2155.591mil,2938.244mil)  Top Layer and 
+                     Pad CN1-3(2130mil,2938.244mil)  Top Layer
+Rule Violations :2
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=50mil) (Conductor Width=50mil) (Air Gap=-1mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=10mil) (Max=200mil) (Preferred=20mil) (All)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=1mil) (Max=100mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=4mil) (All),(All)
+   Violation between Pad U2-9(2672mil,4850mil)  Top Layer and 
+                     Pad U2-1(2769.441mil,4775mil)  Top Layer
+   Violation between Pad U2-9(2672mil,4850mil)  Top Layer and 
+                     Pad U2-2(2769.441mil,4825mil)  Top Layer
+   Violation between Pad U2-9(2672mil,4850mil)  Top Layer and 
+                     Pad U2-3(2769.441mil,4875mil)  Top Layer
+   Violation between Pad U2-9(2672mil,4850mil)  Top Layer and 
+                     Pad U2-4(2769.441mil,4925mil)  Top Layer
+   Violation between Pad U2-9(2672mil,4850mil)  Top Layer and 
+                     Pad U2-5(2574.559mil,4925mil)  Top Layer
+   Violation between Pad U2-9(2672mil,4850mil)  Top Layer and 
+                     Pad U2-6(2574.559mil,4875mil)  Top Layer
+   Violation between Pad U2-9(2672mil,4850mil)  Top Layer and 
+                     Pad U2-7(2574.559mil,4825mil)  Top Layer
+   Violation between Pad U2-9(2672mil,4850mil)  Top Layer and 
+                     Pad U2-8(2574.559mil,4775mil)  Top Layer
+   Violation between Via (2683mil,3652mil) Top Layer to Bottom Layer and 
+                     Pad R4-1(2693.567mil,3604mil)  Top Layer
+   Violation between Pad CN1-2(2104.41mil,2938.244mil)  Top Layer and 
+                     Pad CN1-1(2078.819mil,2938.244mil)  Top Layer
+   Violation between Pad CN1-3(2130mil,2938.244mil)  Top Layer and 
+                     Pad CN1-2(2104.41mil,2938.244mil)  Top Layer
+   Violation between Pad CN1-4(2155.591mil,2938.244mil)  Top Layer and 
+                     Pad CN1-3(2130mil,2938.244mil)  Top Layer
+   Violation between Pad CN1-5(2181.181mil,2938.244mil)  Top Layer and 
+                     Pad CN1-4(2155.591mil,2938.244mil)  Top Layer
+   Violation between Pad CN2-2(2600.157mil,3258.803mil)  Top Layer and 
+                     Pad CN2-1(2556.85mil,3258.803mil)  Top Layer
+   Violation between Pad CN2-3(2643.465mil,3258.803mil)  Top Layer and 
+                     Pad CN2-2(2600.157mil,3258.803mil)  Top Layer
+   Violation between Pad CN2-4(2686.772mil,3258.803mil)  Top Layer and 
+                     Pad CN2-3(2643.465mil,3258.803mil)  Top Layer
+   Violation between Pad CN2-5(2730.079mil,3258.803mil)  Top Layer and 
+                     Pad CN2-4(2686.772mil,3258.803mil)  Top Layer
+   Violation between Pad CN2-6(2773.386mil,3258.803mil)  Top Layer and 
+                     Pad CN2-5(2730.079mil,3258.803mil)  Top Layer
+   Violation between Pad CN2-7(2816.693mil,3258.803mil)  Top Layer and 
+                     Pad CN2-6(2773.386mil,3258.803mil)  Top Layer
+   Violation between Pad C6-1(3200.433mil,4825mil)  Bottom Layer and 
+                     Pad C3-1(3193mil,4752.102mil)  Multi-Layer
+Rule Violations :20
+
+Processing Rule : Silk To Solder Mask (Clearance=2mil) (IsPad),(All)
+   Violation between Pad R4-2(2764.433mil,3604mil)  Top Layer and 
+                     Arc (3079.425mil,3943.953mil)  Top Overlay
+   Violation between Pad BT4-1(2587.299mil,3941mil)  Multi-Layer and 
+                     Arc (3079.425mil,3943.953mil)  Top Overlay
+   Violation between Track (2958.622mil,2871.992mil)(2958.622mil,3434mil)  Top Overlay and 
+                     Pad CN2-9(2958.425mil,3022.583mil)  Top Layer
+   Violation between Track (2415.315mil,2871.992mil)(2415.315mil,3432.031mil)  Top Overlay and 
+                     Pad CN2-9(2411.575mil,3022.583mil)  Top Layer
+   Violation between Track (2415.315mil,2871.992mil)(2415.315mil,3432.031mil)  Top Overlay and 
+                     Pad CN2-9(2411.575mil,3345.417mil)  Top Layer
+   Violation between Track (2958.622mil,2871.992mil)(2958.622mil,3434mil)  Top Overlay and 
+                     Pad CN2-9(2958.425mil,3345.417mil)  Top Layer
+   Violation between Track (3210.417mil,3032.063mil)(3237.976mil,3032.063mil)  Top Overlay and 
+                     Pad BT3-2(3174mil,3058.638mil)  Top Layer
+   Violation between Track (3263.024mil,2783.937mil)(3290.583mil,2783.937mil)  Top Overlay and 
+                     Pad BT1-2(3327mil,2757.362mil)  Top Layer
+   Violation between Track (3415.024mil,2783.937mil)(3442.583mil,2783.937mil)  Top Overlay and 
+                     Pad BT2-2(3479mil,2757.362mil)  Top Layer
+   Violation between Track (1971.87mil,2775.512mil)(1971.87mil,3705.63mil)  Top Overlay and 
+                     Pad CN1-0(1988.268mil,2832.929mil)  Multi-Layer
+Rule Violations :10
+
+Processing Rule : Silk to Silk (Clearance=2mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+Rule Violations :0
+
+
+Violations Detected : 32
+Time Elapsed        : 00:00:01

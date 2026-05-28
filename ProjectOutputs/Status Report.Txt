@@ -1,0 +1,13 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of Project [MotoCharger_project.PrjPcb]
+   Generated File[MotoCharger_1_0_panelizado_3x2.GM31]
+   Generated File[MotoCharger_1_0_panelizado_3x2.RUL]
+   Generated File[MotoCharger_1_0_panelizado_3x2.EXTREP]
+   Generated File[MotoCharger_1_0_panelizado_3x2.REP]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 21:14:41 On 27/05/2026

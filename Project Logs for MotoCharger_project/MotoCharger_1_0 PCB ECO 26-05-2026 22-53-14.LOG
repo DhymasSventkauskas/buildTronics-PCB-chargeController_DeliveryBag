@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=12V_OUT Pin=CN5-7
+Removed Pin From Net: NetName=GND Pin=CN5-10
+Removed Pin From Net: NetName=12V_OUT Pin=CN9-8
+Removed Pin From Net: NetName=GND Pin=CN9-9
+Added Pin To Net: NetName=GND Pin=CN5-7
+Added Pin To Net: NetName=12V_OUT Pin=CN5-10
+Added Pin To Net: NetName=GND Pin=CN9-8
+Added Pin To Net: NetName=12V_OUT Pin=CN9-9

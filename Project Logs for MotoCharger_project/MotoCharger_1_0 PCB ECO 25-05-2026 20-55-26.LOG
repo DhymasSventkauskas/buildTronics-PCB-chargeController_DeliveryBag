@@ -1,0 +1,10 @@
+Added Component: Designator=D2(DIODEDO214AC)
+Added Component: Designator=D3(DIODEDO214AC)
+Added Pin To Net: NetName=BAT_MOTO_HALL Pin=D2-A
+Added Pin To Net: NetName=BAT_AUX_HALL Pin=D3-A
+Added Pin To Net: NetName=NetD2_K Pin=D2-K
+Added Pin To Net: NetName=NetD2_K Pin=D3-K
+Added Pin To Net: NetName=NetD2_K Pin=PTC1-1
+Added Net: Name=NetD2_K
+Added Member To Class: ClassName=Fonte Member=Component D2 Generic Diode
+Added Member To Class: ClassName=Fonte Member=Component D3 Generic Diode

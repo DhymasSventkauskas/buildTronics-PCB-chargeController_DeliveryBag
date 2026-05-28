@@ -1,0 +1,6 @@
+Record=SheetSymbol|SourceDocument=MotoCharger.SchDoc|Designator=ESP32|SchDesignator=ESP32|FileName=Controlador.SchDoc|SymbolType=Normal|RawFileName=Controlador.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=MotoCharger.SchDoc|Designator=Fonte|SchDesignator=Fonte|FileName=Fonte.SchDoc|SymbolType=Normal|RawFileName=Fonte.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=MotoCharger.SchDoc|Designator=Inputs|SchDesignator=Inputs|FileName=Inputs.SchDoc|SymbolType=Normal|RawFileName=Inputs.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=MotoCharger.SchDoc|Designator=Potencia e corrente|SchDesignator=Potencia e corrente|FileName=Potencia e corrente.SchDoc|SymbolType=Normal|RawFileName=Potencia e corrente.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=MotoCharger.SchDoc|Designator=RTC|SchDesignator=RTC|FileName=RTC.SchDoc|SymbolType=Normal|RawFileName=RTC.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=TopLevelDocument|FileName=MotoCharger.SchDoc

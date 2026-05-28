@@ -1,0 +1,26 @@
+Removed Pin From Net: NetName=SDA_RTC Pin=U1-12
+Removed Pin From Net: NetName=SCL_RTC Pin=U1-17
+Added Component: Designator=CN5(PINBAR 10X2)
+Added Pin To Net: NetName=IO04 Pin=CN5-1
+Added Pin To Net: NetName=IO18 Pin=CN5-2
+Added Pin To Net: NetName=IO21 Pin=CN5-3
+Added Pin To Net: NetName=IO38 Pin=CN5-4
+Added Pin To Net: NetName=IO39 Pin=CN5-5
+Added Pin To Net: NetName=IO40 Pin=CN5-6
+Added Pin To Net: NetName=IO41 Pin=CN5-7
+Added Pin To Net: NetName=IO42 Pin=CN5-8
+Added Pin To Net: NetName=IO06 Pin=CN5-9
+Added Pin To Net: NetName=IO07 Pin=CN5-10
+Added Pin To Net: NetName=RXD0 Pin=CN5-11
+Added Pin To Net: NetName=DATA0 Pin=CN5-12
+Added Pin To Net: NetName=TXD0 Pin=CN5-13
+Added Pin To Net: NetName=CLK Pin=CN5-14
+Added Pin To Net: NetName=SDA_RTC Pin=CN5-15
+Added Pin To Net: NetName=CMD Pin=CN5-16
+Added Pin To Net: NetName=SCL_RTC Pin=CN5-17
+Added Pin To Net: NetName=3V3 Pin=CN5-18
+Added Pin To Net: NetName=12V_OUT Pin=CN5-19
+Added Pin To Net: NetName=GND Pin=CN5-20
+Added Pin To Net: NetName=SCL_RTC Pin=U1-12
+Added Pin To Net: NetName=SDA_RTC Pin=U1-17
+Added Member To Class: ClassName=MotoCharger Member=Component CN5 PINBAR 10X2

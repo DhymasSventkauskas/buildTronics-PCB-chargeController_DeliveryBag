@@ -1,0 +1,9 @@
+Change Component Footprint: Designator=D8 Old Footprint=Resistor 3W New Footprint=DO-41
+Change Component Footprint: Designator=D9 Old Footprint=Resistor 3W New Footprint=DO-41
+Change Component Footprint: Designator=D10 Old Footprint=Resistor 3W New Footprint=DO-41
+Added Pin To Net: NetName=NetD8_A Pin=D8-A
+Added Pin To Net: NetName=NetD8_K Pin=D8-K
+Added Pin To Net: NetName=BAT_MOTO_HALL Pin=D9-A
+Added Pin To Net: NetName=NetD8_A Pin=D9-K
+Added Pin To Net: NetName=CARGA_BAU Pin=D10-A
+Added Pin To Net: NetName=NetCN8_2 Pin=D10-K

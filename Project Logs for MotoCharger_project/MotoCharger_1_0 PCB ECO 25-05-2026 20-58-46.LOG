@@ -1,0 +1,4 @@
+Added Component: Designator=D4(DIODE_SMC)
+Added Pin To Net: NetName=GND Pin=D4-A
+Added Pin To Net: NetName=12V_OUT Pin=D4-K
+Added Member To Class: ClassName=Fonte Member=Component D4 Transzorb 20v
