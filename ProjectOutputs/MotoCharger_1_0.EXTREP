@@ -1,5 +1,5 @@
 ------------------------------------------------------------------------------------------
-Gerber File Extension Report For: MotoCharger_1_0.GBR   27/05/2026  11:51:05
+Gerber File Extension Report For: MotoCharger_1_0.GBR   01/06/2026  16:16:55
 ------------------------------------------------------------------------------------------
 
 
@@ -8,6 +8,10 @@ Layer Extension     Layer Description
 ------------------------------------------------------------------------------------------
 .GTL                Top Layer                               
 .GBL                Bottom Layer                            
-.GD1                Drill Drawing                           
-.GG1                Drill Guide                             
+.GTO                Top Overlay                             
+.GTP                Top Paste                               
+.GTS                Top Solder                              
+.GBS                Bottom Solder                           
+.GBP                Bottom Paste                            
+.GBO                Bottom Overlay                          
 ------------------------------------------------------------------------------------------

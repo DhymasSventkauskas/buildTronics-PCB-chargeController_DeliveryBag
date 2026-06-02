@@ -1,7 +1,7 @@
 Protel Design System Design Rule Check
 PCB File : Z:\C_Host\Altium\chargeController_DeliveryBag\MotoCharger_1_0.PcbDoc
-Date     : 27/05/2026
-Time     : 11:32:18
+Date     : 01/06/2026
+Time     : 21:54:52
 
 Processing Rule : Clearance Constraint (Gap=25mil) (Disabled)((InNet('GND') AND IsRegion)),(All)
 Rule Violations :0
@@ -19,10 +19,10 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
 Rule Violations :0
 
 Processing Rule : Clearance Constraint (Gap=10mil) (All),(All)
-   Violation between Pad CN1-2(2104.41mil,2938.244mil)  Top Layer and 
-                     Pad CN1-1(2078.819mil,2938.244mil)  Top Layer
-   Violation between Pad CN1-4(2155.591mil,2938.244mil)  Top Layer and 
-                     Pad CN1-3(2130mil,2938.244mil)  Top Layer
+   Violation between Pad CN1-2(2834.41mil,216.244mil)  Top Layer and 
+                     Pad CN1-1(2808.819mil,216.244mil)  Top Layer
+   Violation between Pad CN1-4(2885.591mil,216.244mil)  Top Layer and 
+                     Pad CN1-3(2860mil,216.244mil)  Top Layer
 Rule Violations :2
 
 Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=50mil) (Conductor Width=50mil) (Air Gap=-1mil) (Entries=4) (All)
@@ -41,77 +41,169 @@ Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
 Rule Violations :0
 
 Processing Rule : Minimum Solder Mask Sliver (Gap=4mil) (All),(All)
-   Violation between Pad U2-9(2672mil,4850mil)  Top Layer and 
-                     Pad U2-1(2769.441mil,4775mil)  Top Layer
-   Violation between Pad U2-9(2672mil,4850mil)  Top Layer and 
-                     Pad U2-2(2769.441mil,4825mil)  Top Layer
-   Violation between Pad U2-9(2672mil,4850mil)  Top Layer and 
-                     Pad U2-3(2769.441mil,4875mil)  Top Layer
-   Violation between Pad U2-9(2672mil,4850mil)  Top Layer and 
-                     Pad U2-4(2769.441mil,4925mil)  Top Layer
-   Violation between Pad U2-9(2672mil,4850mil)  Top Layer and 
-                     Pad U2-5(2574.559mil,4925mil)  Top Layer
-   Violation between Pad U2-9(2672mil,4850mil)  Top Layer and 
-                     Pad U2-6(2574.559mil,4875mil)  Top Layer
-   Violation between Pad U2-9(2672mil,4850mil)  Top Layer and 
-                     Pad U2-7(2574.559mil,4825mil)  Top Layer
-   Violation between Pad U2-9(2672mil,4850mil)  Top Layer and 
-                     Pad U2-8(2574.559mil,4775mil)  Top Layer
-   Violation between Via (2683mil,3652mil) Top Layer to Bottom Layer and 
-                     Pad R4-1(2693.567mil,3604mil)  Top Layer
-   Violation between Pad CN1-2(2104.41mil,2938.244mil)  Top Layer and 
-                     Pad CN1-1(2078.819mil,2938.244mil)  Top Layer
-   Violation between Pad CN1-3(2130mil,2938.244mil)  Top Layer and 
-                     Pad CN1-2(2104.41mil,2938.244mil)  Top Layer
-   Violation between Pad CN1-4(2155.591mil,2938.244mil)  Top Layer and 
-                     Pad CN1-3(2130mil,2938.244mil)  Top Layer
-   Violation between Pad CN1-5(2181.181mil,2938.244mil)  Top Layer and 
-                     Pad CN1-4(2155.591mil,2938.244mil)  Top Layer
-   Violation between Pad CN2-2(2600.157mil,3258.803mil)  Top Layer and 
-                     Pad CN2-1(2556.85mil,3258.803mil)  Top Layer
-   Violation between Pad CN2-3(2643.465mil,3258.803mil)  Top Layer and 
-                     Pad CN2-2(2600.157mil,3258.803mil)  Top Layer
-   Violation between Pad CN2-4(2686.772mil,3258.803mil)  Top Layer and 
-                     Pad CN2-3(2643.465mil,3258.803mil)  Top Layer
-   Violation between Pad CN2-5(2730.079mil,3258.803mil)  Top Layer and 
-                     Pad CN2-4(2686.772mil,3258.803mil)  Top Layer
-   Violation between Pad CN2-6(2773.386mil,3258.803mil)  Top Layer and 
-                     Pad CN2-5(2730.079mil,3258.803mil)  Top Layer
-   Violation between Pad CN2-7(2816.693mil,3258.803mil)  Top Layer and 
-                     Pad CN2-6(2773.386mil,3258.803mil)  Top Layer
-   Violation between Pad C6-1(3200.433mil,4825mil)  Bottom Layer and 
-                     Pad C3-1(3193mil,4752.102mil)  Multi-Layer
-Rule Violations :20
+   Violation between Pad C14-1(1300.433mil,1743mil)  Top Layer and 
+                     Pad R35-2(1300.433mil,1788mil)  Top Layer
+   Violation between Pad C14-2(1229.567mil,1743mil)  Top Layer and 
+                     Pad R35-1(1229.567mil,1788mil)  Top Layer
+   Violation between Pad C12-1(1134mil,2276.433mil)  Top Layer and 
+                     Pad R34-2(1134mil,2316.567mil)  Top Layer
+   Violation between Pad U2-9(1806mil,2356mil)  Top Layer and 
+                     Pad U2-1(1903.441mil,2281mil)  Top Layer
+   Violation between Pad U2-9(1806mil,2356mil)  Top Layer and 
+                     Pad U2-2(1903.441mil,2331mil)  Top Layer
+   Violation between Pad U2-9(1806mil,2356mil)  Top Layer and 
+                     Pad U2-3(1903.441mil,2381mil)  Top Layer
+   Violation between Pad U2-9(1806mil,2356mil)  Top Layer and 
+                     Pad U2-4(1903.441mil,2431mil)  Top Layer
+   Violation between Pad U2-9(1806mil,2356mil)  Top Layer and 
+                     Pad U2-5(1708.559mil,2431mil)  Top Layer
+   Violation between Pad U2-9(1806mil,2356mil)  Top Layer and 
+                     Pad U2-6(1708.559mil,2381mil)  Top Layer
+   Violation between Pad U2-9(1806mil,2356mil)  Top Layer and 
+                     Pad U2-7(1708.559mil,2331mil)  Top Layer
+   Violation between Pad U2-9(1806mil,2356mil)  Top Layer and 
+                     Pad U2-8(1708.559mil,2281mil)  Top Layer
+   Violation between Via (1817mil,1158mil) Top Layer to Bottom Layer and 
+                     Pad R4-1(1827.567mil,1110mil)  Top Layer
+   Violation between Pad CN2-2(1734.158mil,764.803mil)  Top Layer and 
+                     Pad CN2-1(1690.85mil,764.803mil)  Top Layer
+   Violation between Pad CN2-3(1777.465mil,764.803mil)  Top Layer and 
+                     Pad CN2-2(1734.158mil,764.803mil)  Top Layer
+   Violation between Pad CN2-4(1820.772mil,764.803mil)  Top Layer and 
+                     Pad CN2-3(1777.465mil,764.803mil)  Top Layer
+   Violation between Pad CN2-5(1864.079mil,764.803mil)  Top Layer and 
+                     Pad CN2-4(1820.772mil,764.803mil)  Top Layer
+   Violation between Pad CN2-6(1907.386mil,764.803mil)  Top Layer and 
+                     Pad CN2-5(1864.079mil,764.803mil)  Top Layer
+   Violation between Pad CN2-7(1950.693mil,764.803mil)  Top Layer and 
+                     Pad CN2-6(1907.386mil,764.803mil)  Top Layer
+   Violation between Pad CN1-2(2834.41mil,216.244mil)  Top Layer and 
+                     Pad CN1-1(2808.819mil,216.244mil)  Top Layer
+   Violation between Pad CN1-3(2860mil,216.244mil)  Top Layer and 
+                     Pad CN1-2(2834.41mil,216.244mil)  Top Layer
+   Violation between Pad CN1-4(2885.591mil,216.244mil)  Top Layer and 
+                     Pad CN1-3(2860mil,216.244mil)  Top Layer
+   Violation between Pad CN1-5(2911.181mil,216.244mil)  Top Layer and 
+                     Pad CN1-4(2885.591mil,216.244mil)  Top Layer
+   Violation between Pad C6-1(2334.433mil,2331mil)  Bottom Layer and 
+                     Pad C3-1(2327mil,2258.102mil)  Multi-Layer
+Rule Violations :23
 
 Processing Rule : Silk To Solder Mask (Clearance=2mil) (IsPad),(All)
-   Violation between Pad R4-2(2764.433mil,3604mil)  Top Layer and 
-                     Arc (3079.425mil,3943.953mil)  Top Overlay
-   Violation between Pad BT4-1(2587.299mil,3941mil)  Multi-Layer and 
-                     Arc (3079.425mil,3943.953mil)  Top Overlay
-   Violation between Track (2958.622mil,2871.992mil)(2958.622mil,3434mil)  Top Overlay and 
-                     Pad CN2-9(2958.425mil,3022.583mil)  Top Layer
-   Violation between Track (2415.315mil,2871.992mil)(2415.315mil,3432.031mil)  Top Overlay and 
-                     Pad CN2-9(2411.575mil,3022.583mil)  Top Layer
-   Violation between Track (2415.315mil,2871.992mil)(2415.315mil,3432.031mil)  Top Overlay and 
-                     Pad CN2-9(2411.575mil,3345.417mil)  Top Layer
-   Violation between Track (2958.622mil,2871.992mil)(2958.622mil,3434mil)  Top Overlay and 
-                     Pad CN2-9(2958.425mil,3345.417mil)  Top Layer
-   Violation between Track (3210.417mil,3032.063mil)(3237.976mil,3032.063mil)  Top Overlay and 
-                     Pad BT3-2(3174mil,3058.638mil)  Top Layer
-   Violation between Track (3263.024mil,2783.937mil)(3290.583mil,2783.937mil)  Top Overlay and 
-                     Pad BT1-2(3327mil,2757.362mil)  Top Layer
-   Violation between Track (3415.024mil,2783.937mil)(3442.583mil,2783.937mil)  Top Overlay and 
-                     Pad BT2-2(3479mil,2757.362mil)  Top Layer
-   Violation between Track (1971.87mil,2775.512mil)(1971.87mil,3705.63mil)  Top Overlay and 
-                     Pad CN1-0(1988.268mil,2832.929mil)  Multi-Layer
-Rule Violations :10
+   Violation between Pad R4-2(1898.433mil,1110mil)  Top Layer and 
+                     Arc (2213.425mil,1449.953mil)  Top Overlay
+   Violation between Pad BT4-1(1721.299mil,1447mil)  Multi-Layer and 
+                     Arc (2213.425mil,1449.953mil)  Top Overlay
+   Violation between Track (2332.417mil,538.063mil)(2359.976mil,538.063mil)  Top Overlay and 
+                     Pad BT3-2(2296mil,564.638mil)  Top Layer
+   Violation between Track (2388.039mil,295.937mil)(2415.598mil,295.937mil)  Top Overlay and 
+                     Pad BT1-2(2452.016mil,269.362mil)  Top Layer
+   Violation between Track (2546.023mil,295.937mil)(2573.583mil,295.937mil)  Top Overlay and 
+                     Pad BT2-2(2610mil,269.362mil)  Top Layer
+   Violation between Track (680.52mil,912.008mil)(680.52mil,2058mil)  Top Overlay and 
+                     Pad U3-1(672.701mil,1938mil)  Top Layer
+   Violation between Track (680.52mil,912.008mil)(680.52mil,2058mil)  Top Overlay and 
+                     Pad U3-2(672.701mil,1888mil)  Top Layer
+   Violation between Track (680.52mil,912.008mil)(680.52mil,2058mil)  Top Overlay and 
+                     Pad U3-3(672.701mil,1838mil)  Top Layer
+   Violation between Track (680.52mil,912.008mil)(680.52mil,2058mil)  Top Overlay and 
+                     Pad U3-4(672.701mil,1788mil)  Top Layer
+   Violation between Text "C14" (1290mil,1799mil)  Top Overlay and 
+                     Pad R35-2(1300.433mil,1788mil)  Top Layer
+   Violation between Text "C14" (1290mil,1799mil)  Top Overlay and 
+                     Pad R35-1(1229.567mil,1788mil)  Top Layer
+   Violation between Text "C12" (1127mil,2308mil)  Top Overlay and 
+                     Pad R34-2(1134mil,2316.567mil)  Top Layer
+   Violation between Text "R18" (1575mil,1309mil)  Top Overlay and 
+                     Pad R33-2(1616mil,1327.433mil)  Top Layer
+   Violation between Text "R33" (1582mil,1383mil)  Top Overlay and 
+                     Pad R18-1(1615mil,1364.567mil)  Top Layer
+   Violation between Text "U5" (1510mil,1501mil)  Top Overlay and 
+                     Pad D3-A(1474mil,1511.354mil)  Top Layer
+   Violation between Text "R35" (1202mil,1849mil)  Top Overlay and 
+                     Pad D2-K(1308.646mil,1889mil)  Top Layer
+   Violation between Track (2092.622mil,377.992mil)(2092.622mil,940mil)  Top Overlay and 
+                     Pad CN2-9(2092.425mil,528.583mil)  Top Layer
+   Violation between Track (1549.315mil,377.992mil)(1549.315mil,938.031mil)  Top Overlay and 
+                     Pad CN2-9(1545.575mil,528.583mil)  Top Layer
+   Violation between Track (1549.315mil,377.992mil)(1549.315mil,938.031mil)  Top Overlay and 
+                     Pad CN2-9(1545.575mil,851.417mil)  Top Layer
+   Violation between Track (2092.622mil,377.992mil)(2092.622mil,940mil)  Top Overlay and 
+                     Pad CN2-9(2092.425mil,851.417mil)  Top Layer
+   Violation between Text "R18" (1575mil,1309mil)  Top Overlay and 
+                     Pad C10-1(1559mil,1326.433mil)  Top Layer
+   Violation between Text "R24" (206mil,707mil)  Bottom Overlay and 
+                     Pad RL1-NF2(133.394mil,704.575mil)  Multi-Layer
+   Violation between Track (680.52mil,912.008mil)(680.52mil,2058mil)  Top Overlay and 
+                     Pad Free-A(680.52mil,2058mil)  Multi-Layer
+   Violation between Text "U3" (623mil,1989mil)  Top Overlay and 
+                     Pad Free-A(680.52mil,2058mil)  Multi-Layer
+   Violation between Track (680.52mil,912.008mil)(680.52mil,2058mil)  Top Overlay and 
+                     Pad Free-K(680.512mil,912mil)  Multi-Layer
+   Violation between Text "R8" (996mil,2000mil)  Bottom Overlay and 
+                     Pad U7-4(958.118mil,2022.882mil)  Bottom Layer
+   Violation between Text "R32" (1057mil,2059mil)  Bottom Overlay and 
+                     Pad C18-1(1021.716mil,2056.567mil)  Bottom Layer
+   Violation between Text "R32" (1057mil,2059mil)  Bottom Overlay and 
+                     Pad R31-2(1073.716mil,2057.567mil)  Bottom Layer
+   Violation between Text "C16" (1108mil,2059mil)  Bottom Overlay and 
+                     Pad R31-2(1073.716mil,2057.567mil)  Bottom Layer
+   Violation between Track (1803.669mil,1804.378mil)(1803.669mil,2099.653mil)  Bottom Overlay and 
+                     Pad C15-2(1807mil,1905.567mil)  Bottom Layer
+   Violation between Track (1803.669mil,1804.378mil)(1803.669mil,2099.653mil)  Bottom Overlay and 
+                     Pad C15-1(1807mil,1976.433mil)  Bottom Layer
+   Violation between Text "R28" (1047mil,501mil)  Bottom Overlay and 
+                     Pad R27-2(1050.433mil,496mil)  Bottom Layer
+   Violation between Text "R28" (1047mil,501mil)  Bottom Overlay and 
+                     Pad R27-1(979.567mil,496mil)  Bottom Layer
+   Violation between Text "R22" (228mil,376mil)  Bottom Overlay and 
+                     Pad Q1-2(195mil,395.63mil)  Bottom Layer
+Rule Violations :34
 
 Processing Rule : Silk to Silk (Clearance=2mil) (All),(All)
-Rule Violations :0
+   Violation between Text "C17" (2654mil,1287mil)  Top Overlay and 
+                     Arc (2764mil,1354mil)  Top Overlay
+   Violation between Text "C13" (1247mil,1590mil)  Top Overlay and 
+                     Arc (1243mil,1602mil)  Top Overlay
+   Violation between Text "C14" (1290mil,1799mil)  Top Overlay and 
+                     Track (1262.047mil,1772.252mil)(1262.047mil,1803.748mil)  Top Overlay
+   Violation between Text "C14" (1290mil,1799mil)  Top Overlay and 
+                     Track (1267.953mil,1772.252mil)(1267.953mil,1803.748mil)  Top Overlay
+   Violation between Text "C13" (1247mil,1590mil)  Top Overlay and 
+                     Track (1196.15mil,1402mil)(1196.15mil,1602mil)  Top Overlay
+   Violation between Text "R33" (1582mil,1383mil)  Top Overlay and 
+                     Track (1599.252mil,1397.047mil)(1630.748mil,1397.047mil)  Top Overlay
+   Violation between Text "R33" (1582mil,1383mil)  Top Overlay and 
+                     Track (1599.252mil,1402.953mil)(1630.748mil,1402.953mil)  Top Overlay
+   Violation between Text "D8" (914mil,1482mil)  Top Overlay and 
+                     Track (915.787mil,1425.386mil)(915.787mil,1598.614mil)  Top Overlay
+   Violation between Text "R35" (1202mil,1849mil)  Top Overlay and 
+                     Track (1210.22mil,1869.315mil)(1237.78mil,1889mil)  Top Overlay
+   Violation between Text "R35" (1202mil,1849mil)  Top Overlay and 
+                     Track (1210.22mil,1869.315mil)(1210.22mil,1908.685mil)  Top Overlay
+   Violation between Text "R35" (1202mil,1849mil)  Top Overlay and 
+                     Track (1237.78mil,1869.315mil)(1237.78mil,1908.685mil)  Top Overlay
+   Violation between Text "CN8" (617mil,1458mil)  Top Overlay and 
+                     Track (680.52mil,912.008mil)(680.52mil,2058mil)  Top Overlay
+   Violation between Text "CN6" (614mil,1652mil)  Top Overlay and 
+                     Track (680.52mil,912.008mil)(680.52mil,2058mil)  Top Overlay
+   Violation between Text "R29" (2254mil,1998mil)  Bottom Overlay and 
+                     Track (2258.394mil,1804.378mil)(2258.394mil,2099.653mil)  Bottom Overlay
+   Violation between Text "R28" (1047mil,501mil)  Bottom Overlay and 
+                     Track (1012.047mil,480.252mil)(1012.047mil,511.748mil)  Bottom Overlay
+   Violation between Text "R28" (1047mil,501mil)  Bottom Overlay and 
+                     Track (1017.953mil,480.252mil)(1017.953mil,511.748mil)  Bottom Overlay
+   Violation between Text "D8" (914mil,1482mil)  Top Overlay and 
+                     Text "D10" (889mil,1490mil)  Top Overlay
+   Violation between Text "C16" (1108mil,2059mil)  Bottom Overlay and 
+                     Text "R32" (1057mil,2059mil)  Bottom Overlay
+   Violation between Text "R31" (1107mil,2184mil)  Bottom Overlay and 
+                     Text "C18" (1055mil,2183mil)  Bottom Overlay
+Rule Violations :19
 
 Processing Rule : Net Antennae (Tolerance=0mil) (All)
 Rule Violations :0
 
 
-Violations Detected : 32
+Violations Detected : 78
 Time Elapsed        : 00:00:01

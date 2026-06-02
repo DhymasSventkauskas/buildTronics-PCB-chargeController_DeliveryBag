@@ -1,0 +1,16 @@
+Added Component: Designator=RL1(RELE JX2RC2)
+Added Component: Designator=RL2(RELE JX2RC2)
+Added Pin To Net: NetName=12V_OUT Pin=RL1-B1
+Added Pin To Net: NetName=NetD7_A Pin=RL1-B2
+Added Pin To Net: NetName=BAT_MOTO_HALL Pin=RL1-C1
+Added Pin To Net: NetName=BAT_MOTO_HALL Pin=RL1-C2
+Added Pin To Net: NetName=NetD8_A Pin=RL1-NA1
+Added Pin To Net: NetName=NetD8_A Pin=RL1-NA2
+Added Pin To Net: NetName=12V_OUT Pin=RL2-B1
+Added Pin To Net: NetName=NetD11_A Pin=RL2-B2
+Added Pin To Net: NetName=BAT_AUX_HALL Pin=RL2-C1
+Added Pin To Net: NetName=BAT_AUX_HALL Pin=RL2-C2
+Added Pin To Net: NetName=CARGA_BAU_HALL Pin=RL2-NA1
+Added Pin To Net: NetName=CARGA_BAU_HALL Pin=RL2-NA2
+Added Member To Class: ClassName=Potencia e corrente Member=Component RL1 Rele JX2RC2
+Added Member To Class: ClassName=Potencia e corrente Member=Component RL2 Rele JX2RC2

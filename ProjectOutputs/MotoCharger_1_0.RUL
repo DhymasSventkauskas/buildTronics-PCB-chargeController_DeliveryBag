@@ -1,8 +1,8 @@
 DRC Rules Export File for PCB: Z:\C_Host\Altium\chargeController_DeliveryBag\MotoCharger_1_0.PcbDoc
-RuleKind=Clearance|RuleName=Malha_GND|Scope=Board|Minimum=25.00
-RuleKind=Clearance|RuleName=Clearance_MicroUSB_D+_e_D-|Scope=Board|Minimum=6.00
-RuleKind=Clearance|RuleName=Clearance_MicroUSB|Scope=Board|Minimum=6.00
-RuleKind=ShortCircuit|RuleName=ShortCircuit|Scope=Board|Allowed=0
-RuleKind=Clearance|RuleName=Clearance|Scope=Board|Minimum=10.00
-RuleKind=Width|RuleName=Width|Scope=Board|Minimum=10.00
 RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion|Scope=Board|Minimum=4.00
+RuleKind=Width|RuleName=Width|Scope=Board|Minimum=10.00
+RuleKind=Clearance|RuleName=Clearance|Scope=Board|Minimum=10.00
+RuleKind=ShortCircuit|RuleName=ShortCircuit|Scope=Board|Allowed=0
+RuleKind=Clearance|RuleName=Clearance_MicroUSB|Scope=Board|Minimum=6.00
+RuleKind=Clearance|RuleName=Clearance_MicroUSB_D+_e_D-|Scope=Board|Minimum=6.00
+RuleKind=Clearance|RuleName=Malha_GND|Scope=Board|Minimum=25.00

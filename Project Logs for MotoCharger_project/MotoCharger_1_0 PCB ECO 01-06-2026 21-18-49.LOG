@@ -1,0 +1,18 @@
+Removed Pin From Net: NetName=IO04 Pin=U1-4
+Removed Pin From Net: NetName=IO17 Pin=U1-10
+Added Component: Designator=BT1(CHAVE_TACTIL2)
+Added Component: Designator=BT2(CHAVE_TACTIL2)
+Added Component: Designator=BT3(CHAVE_TACTIL2)
+Added Pin To Net: NetName=EN Pin=BT1-1
+Added Pin To Net: NetName=GND Pin=BT1-2
+Added Pin To Net: NetName=NetBT2_1 Pin=BT2-1
+Added Pin To Net: NetName=GND Pin=BT2-2
+Added Pin To Net: NetName=GND Pin=BT3-1
+Added Pin To Net: NetName=NetBT3_2 Pin=BT3-2
+Added Pin To Net: NetName=IO17 Pin=U1-4
+Added Pin To Net: NetName=IO04 Pin=U1-10
+Change Net Name : Old Net Name=IO04 New Net Name=IO17
+Change Net Name : Old Net Name=IO17 New Net Name=IO04
+Added Member To Class: ClassName=ESP32 Member=Component BT1 Push button
+Added Member To Class: ClassName=ESP32 Member=Component BT2 Push button
+Added Member To Class: ClassName=MotoCharger Member=Component BT3 Botao Reset

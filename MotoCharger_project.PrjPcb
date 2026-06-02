@@ -127,7 +127,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 
 [Document7]
-DocumentPath=MotoCharger_1_0.PcbDoc
+DocumentPath=MotoCharger_1_2.PcbDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -158,96 +158,284 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 
+[Document9]
+DocumentPath=Job1.OutJob
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=1
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+
 [GeneratedDocument1]
 DocumentPath=ProjectOutputs\Design Rule Check - MotoCharger_1_0.html
 DItemRevisionGUID=
 
 [GeneratedDocument2]
-DocumentPath=ProjectOutputs\MotoCharger_1_0-RoundHoles.TXT
+DocumentPath=ProjectOutputs\Design Rule Check - MotoCharger_1_2.html
 DItemRevisionGUID=
 
 [GeneratedDocument3]
-DocumentPath=ProjectOutputs\MotoCharger_1_0-SlotHoles.TXT
+DocumentPath=ProjectOutputs\MotoCharger_1_0-RoundHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument4]
-DocumentPath=ProjectOutputs\MotoCharger_1_0.DRR
+DocumentPath=ProjectOutputs\MotoCharger_1_0-SlotHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument5]
-DocumentPath=ProjectOutputs\MotoCharger_1_0.EXTREP
+DocumentPath=ProjectOutputs\MotoCharger_1_0.DRR
 DItemRevisionGUID=
 
 [GeneratedDocument6]
-DocumentPath=ProjectOutputs\MotoCharger_1_0.GBL
+DocumentPath=ProjectOutputs\MotoCharger_1_0.EXTREP
 DItemRevisionGUID=
 
 [GeneratedDocument7]
-DocumentPath=ProjectOutputs\MotoCharger_1_0.GD1
+DocumentPath=ProjectOutputs\MotoCharger_1_0.GBL
 DItemRevisionGUID=
 
 [GeneratedDocument8]
-DocumentPath=ProjectOutputs\MotoCharger_1_0.GG1
+DocumentPath=ProjectOutputs\MotoCharger_1_0.GBO
 DItemRevisionGUID=
 
 [GeneratedDocument9]
-DocumentPath=ProjectOutputs\MotoCharger_1_0.GTL
+DocumentPath=ProjectOutputs\MotoCharger_1_0.GBP
 DItemRevisionGUID=
 
 [GeneratedDocument10]
-DocumentPath=ProjectOutputs\MotoCharger_1_0.LDP
+DocumentPath=ProjectOutputs\MotoCharger_1_0.GBS
 DItemRevisionGUID=
 
 [GeneratedDocument11]
-DocumentPath=ProjectOutputs\MotoCharger_1_0.REP
+DocumentPath=ProjectOutputs\MotoCharger_1_0.GD1
 DItemRevisionGUID=
 
 [GeneratedDocument12]
-DocumentPath=ProjectOutputs\MotoCharger_1_0.RUL
+DocumentPath=ProjectOutputs\MotoCharger_1_0.GG1
 DItemRevisionGUID=
 
 [GeneratedDocument13]
-DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2-RoundHoles.TXT
+DocumentPath=ProjectOutputs\MotoCharger_1_0.GTL
 DItemRevisionGUID=
 
 [GeneratedDocument14]
-DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2-SlotHoles.TXT
+DocumentPath=ProjectOutputs\MotoCharger_1_0.GTO
 DItemRevisionGUID=
 
 [GeneratedDocument15]
-DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.DRR
+DocumentPath=ProjectOutputs\MotoCharger_1_0.GTP
 DItemRevisionGUID=
 
 [GeneratedDocument16]
-DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.EXTREP
+DocumentPath=ProjectOutputs\MotoCharger_1_0.GTS
 DItemRevisionGUID=
 
 [GeneratedDocument17]
-DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.GBL
+DocumentPath=ProjectOutputs\MotoCharger_1_0.LDP
 DItemRevisionGUID=
 
 [GeneratedDocument18]
-DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.GD1
+DocumentPath=ProjectOutputs\MotoCharger_1_0.REP
 DItemRevisionGUID=
 
 [GeneratedDocument19]
-DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.GG1
+DocumentPath=ProjectOutputs\MotoCharger_1_0.RUL
 DItemRevisionGUID=
 
 [GeneratedDocument20]
-DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.GTL
+DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2-RoundHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument21]
-DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.LDP
+DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2-SlotHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument22]
-DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.REP
+DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.DRR
 DItemRevisionGUID=
 
 [GeneratedDocument23]
+DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.EXTREP
+DItemRevisionGUID=
+
+[GeneratedDocument24]
+DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.GBL
+DItemRevisionGUID=
+
+[GeneratedDocument25]
+DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.GD1
+DItemRevisionGUID=
+
+[GeneratedDocument26]
+DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.GG1
+DItemRevisionGUID=
+
+[GeneratedDocument27]
+DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.GM31
+DItemRevisionGUID=
+
+[GeneratedDocument28]
+DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.GTL
+DItemRevisionGUID=
+
+[GeneratedDocument29]
+DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.LDP
+DItemRevisionGUID=
+
+[GeneratedDocument30]
+DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.REP
+DItemRevisionGUID=
+
+[GeneratedDocument31]
 DocumentPath=ProjectOutputs\MotoCharger_1_0_panelizado_3x2.RUL
+DItemRevisionGUID=
+
+[GeneratedDocument32]
+DocumentPath=ProjectOutputs\MotoCharger_1_1-RoundHoles.TXT
+DItemRevisionGUID=
+
+[GeneratedDocument33]
+DocumentPath=ProjectOutputs\MotoCharger_1_1-SlotHoles.TXT
+DItemRevisionGUID=
+
+[GeneratedDocument34]
+DocumentPath=ProjectOutputs\MotoCharger_1_1.DRR
+DItemRevisionGUID=
+
+[GeneratedDocument35]
+DocumentPath=ProjectOutputs\MotoCharger_1_1.EXTREP
+DItemRevisionGUID=
+
+[GeneratedDocument36]
+DocumentPath=ProjectOutputs\MotoCharger_1_1.GBL
+DItemRevisionGUID=
+
+[GeneratedDocument37]
+DocumentPath=ProjectOutputs\MotoCharger_1_1.GBO
+DItemRevisionGUID=
+
+[GeneratedDocument38]
+DocumentPath=ProjectOutputs\MotoCharger_1_1.GBP
+DItemRevisionGUID=
+
+[GeneratedDocument39]
+DocumentPath=ProjectOutputs\MotoCharger_1_1.GBS
+DItemRevisionGUID=
+
+[GeneratedDocument40]
+DocumentPath=ProjectOutputs\MotoCharger_1_1.GD1
+DItemRevisionGUID=
+
+[GeneratedDocument41]
+DocumentPath=ProjectOutputs\MotoCharger_1_1.GG1
+DItemRevisionGUID=
+
+[GeneratedDocument42]
+DocumentPath=ProjectOutputs\MotoCharger_1_1.GTL
+DItemRevisionGUID=
+
+[GeneratedDocument43]
+DocumentPath=ProjectOutputs\MotoCharger_1_1.GTO
+DItemRevisionGUID=
+
+[GeneratedDocument44]
+DocumentPath=ProjectOutputs\MotoCharger_1_1.GTP
+DItemRevisionGUID=
+
+[GeneratedDocument45]
+DocumentPath=ProjectOutputs\MotoCharger_1_1.GTS
+DItemRevisionGUID=
+
+[GeneratedDocument46]
+DocumentPath=ProjectOutputs\MotoCharger_1_1.LDP
+DItemRevisionGUID=
+
+[GeneratedDocument47]
+DocumentPath=ProjectOutputs\MotoCharger_1_1.REP
+DItemRevisionGUID=
+
+[GeneratedDocument48]
+DocumentPath=ProjectOutputs\MotoCharger_1_1.RUL
+DItemRevisionGUID=
+
+[GeneratedDocument49]
+DocumentPath=ProjectOutputs\MotoCharger_1_2-RoundHoles.TXT
+DItemRevisionGUID=
+
+[GeneratedDocument50]
+DocumentPath=ProjectOutputs\MotoCharger_1_2-SlotHoles.TXT
+DItemRevisionGUID=
+
+[GeneratedDocument51]
+DocumentPath=ProjectOutputs\MotoCharger_1_2.DRR
+DItemRevisionGUID=
+
+[GeneratedDocument52]
+DocumentPath=ProjectOutputs\MotoCharger_1_2.EXTREP
+DItemRevisionGUID=
+
+[GeneratedDocument53]
+DocumentPath=ProjectOutputs\MotoCharger_1_2.GBL
+DItemRevisionGUID=
+
+[GeneratedDocument54]
+DocumentPath=ProjectOutputs\MotoCharger_1_2.GBO
+DItemRevisionGUID=
+
+[GeneratedDocument55]
+DocumentPath=ProjectOutputs\MotoCharger_1_2.GBP
+DItemRevisionGUID=
+
+[GeneratedDocument56]
+DocumentPath=ProjectOutputs\MotoCharger_1_2.GBS
+DItemRevisionGUID=
+
+[GeneratedDocument57]
+DocumentPath=ProjectOutputs\MotoCharger_1_2.GD1
+DItemRevisionGUID=
+
+[GeneratedDocument58]
+DocumentPath=ProjectOutputs\MotoCharger_1_2.GG1
+DItemRevisionGUID=
+
+[GeneratedDocument59]
+DocumentPath=ProjectOutputs\MotoCharger_1_2.GKO
+DItemRevisionGUID=
+
+[GeneratedDocument60]
+DocumentPath=ProjectOutputs\MotoCharger_1_2.GTL
+DItemRevisionGUID=
+
+[GeneratedDocument61]
+DocumentPath=ProjectOutputs\MotoCharger_1_2.GTO
+DItemRevisionGUID=
+
+[GeneratedDocument62]
+DocumentPath=ProjectOutputs\MotoCharger_1_2.GTP
+DItemRevisionGUID=
+
+[GeneratedDocument63]
+DocumentPath=ProjectOutputs\MotoCharger_1_2.GTS
+DItemRevisionGUID=
+
+[GeneratedDocument64]
+DocumentPath=ProjectOutputs\MotoCharger_1_2.LDP
+DItemRevisionGUID=
+
+[GeneratedDocument65]
+DocumentPath=ProjectOutputs\MotoCharger_1_2.REP
+DItemRevisionGUID=
+
+[GeneratedDocument66]
+DocumentPath=ProjectOutputs\MotoCharger_1_2.RUL
 DItemRevisionGUID=
 
 [Configuration1]
@@ -554,7 +742,7 @@ OutputDefault3=0
 [OutputGroup5]
 Name=Fabrication Outputs
 Description=
-TargetPrinter=ET0021B775C14A#:10
+TargetPrinter=Microsoft Print to PDF#:4
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintWhat=1
 OutputType1=ODB
 OutputName1=ODB++ Files
@@ -639,7 +827,7 @@ OutputDocumentPath9=
 OutputVariantName9=[No Variations]
 OutputDefault9=0
 Configuration9_Name1=OutputConfigurationParameter1
-Configuration9_Item1=AddToAllPlots.Set=SerializeLayerHash.Version~2,ClassName~TLayerToBoolean|CentrePlots=False|DrillDrawingSymbol=GraphicsSymbol|DrillDrawingSymbolSize=500000|EmbeddedApertures=True|FilmBorderSize=10000000|FilmXSize=200000000|FilmYSize=160000000|FlashAllFills=False|FlashPadShapes=True|G54OnApertureChange=False|GenerateDRCRulesFile=True|GenerateReliefShapes=True|GerberUnit=Metric|IncludeUnconnectedMidLayerPads=False|LeadingAndTrailingZeroesMode=SuppressLeadingZeroes|MaxApertureSize=2500000|MinusApertureTolerance=39|Mirror.Set=SerializeLayerHash.Version~2,ClassName~TLayerToBoolean|MirrorDrillDrawingPlots=False|MirrorDrillGuidePlots=False|NumberOfDecimals=4|OptimizeChangeLocationCommands=True|OriginPosition=Relative|Panelize=False|Plot.Set=SerializeLayerHash.Version~2,ClassName~TLayerToBoolean,16777217~1,16842751~1|PlotPositivePlaneLayers=False|PlotUsedDrillDrawingLayerPairs=True|PlotUsedDrillGuideLayerPairs=True|PlusApertureTolerance=39|Record=GerberView|SoftwareArcs=False|Sorted=False
+Configuration9_Item1=AddToAllPlots.Set=SerializeLayerHash.Version~2,ClassName~TLayerToBoolean|CentrePlots=False|DrillDrawingSymbol=GraphicsSymbol|DrillDrawingSymbolSize=500000|EmbeddedApertures=True|FilmBorderSize=10000000|FilmXSize=200000000|FilmYSize=160000000|FlashAllFills=False|FlashPadShapes=True|G54OnApertureChange=False|GenerateDRCRulesFile=True|GenerateReliefShapes=True|GerberUnit=Metric|IncludeUnconnectedMidLayerPads=False|LeadingAndTrailingZeroesMode=SuppressLeadingZeroes|MaxApertureSize=2500000|MinusApertureTolerance=39|Mirror.Set=SerializeLayerHash.Version~2,ClassName~TLayerToBoolean|MirrorDrillDrawingPlots=False|MirrorDrillGuidePlots=False|NumberOfDecimals=4|OptimizeChangeLocationCommands=True|OriginPosition=Relative|Panelize=False|Plot.Set=SerializeLayerHash.Version~2,ClassName~TLayerToBoolean,16973830~1,16973832~1,16973834~1,16777217~1,16842751~1,16973835~1,16973833~1,16973831~1,16973837~1|PlotPositivePlaneLayers=False|PlotUsedDrillDrawingLayerPairs=True|PlotUsedDrillGuideLayerPairs=True|PlusApertureTolerance=39|Record=GerberView|SoftwareArcs=False|Sorted=False
 
 [OutputGroup6]
 Name=Report Outputs

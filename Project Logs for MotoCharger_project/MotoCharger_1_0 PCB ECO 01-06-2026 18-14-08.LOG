@@ -1,0 +1,4 @@
+Added Component: Designator=D12(DO-41)
+Added Pin To Net: NetName=BAT_MOTO_HALL Pin=D12-A
+Added Pin To Net: NetName=NetD12_K Pin=D12-K
+Added Member To Class: ClassName=Potencia e corrente Member=Component D12 Diodo 20A

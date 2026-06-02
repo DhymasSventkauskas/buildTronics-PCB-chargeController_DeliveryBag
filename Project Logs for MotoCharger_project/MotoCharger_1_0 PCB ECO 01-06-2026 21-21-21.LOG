@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=IO15 Pin=R24-1
+Removed Pin From Net: NetName=IO16 Pin=R28-1
+Added Pin To Net: NetName=IO16 Pin=R24-1
+Added Pin To Net: NetName=IO15 Pin=R28-1

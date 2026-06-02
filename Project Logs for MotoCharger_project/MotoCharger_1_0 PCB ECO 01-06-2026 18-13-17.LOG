@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=BAT_MOTO_HALL Pin=RL1-C1
+Removed Pin From Net: NetName=BAT_MOTO_HALL Pin=RL1-C2
+Added Pin To Net: NetName=NetD12_K Pin=RL1-C1
+Added Pin To Net: NetName=NetD12_K Pin=RL1-C2
+Added Net: Name=NetD12_K
